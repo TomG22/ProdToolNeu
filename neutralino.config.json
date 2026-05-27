@@ -1,0 +1,37 @@
+{
+  "applicationId": "js.neutralino.MYAPP",
+  "version": "1.0.0",
+  "defaultMode": "window",
+  "documentRoot": "/app/build/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "exportAuthInfo": false,
+  "nativeAllowList": [
+    "app.*"
+  ],
+  "modes": {
+    "window": {
+      "title": "ProdToolNeu",
+      "width": 800,
+      "height": 500,
+      "minWidth": 400,
+      "minHeight": 200,
+      "icon": "/app/app-icon.png"
+    }
+  },
+  "cli": {
+    "binaryName": "ProdToolNeu",
+    "resourcesPath": "/app/build/",
+    "extensionsPath": "/extensions/",
+    "binaryVersion": "6.2.0",
+    "clientVersion": "6.2.0",
+    "frontendLibrary": {
+      "patchFile": "/app/src/app.html",
+      "devUrl": "http://localhost:5173",
+      "projectPath": "/app/",
+      "devCommand": "pnpm dev",
+      "buildCommand": "pnpm build"
+    }
+  }
+}
